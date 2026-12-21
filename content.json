@@ -1,0 +1,87 @@
+{
+  "profile": {
+    "name": "Kamal K Sirivuri",
+    "initials": "KS",
+    "role": "Advanced Digital & Additive Manufacturing · Khalifa University",
+    "headline": "Engineering ideas.\nCreating possibilities.",
+    "bio": "I’m Kamal K Sirivuri, based at the Advanced Digital & Additive Manufacturing (ADAM) Center in the Department of Mechanical and Nuclear Engineering at Khalifa University of Science and Technology, Abu Dhabi, UAE.\n\nThis is a space for my research, projects, and ideas.",
+    "location": "Abu Dhabi, UAE",
+    "email": "skamal37@outlook.com",
+    "github": "",
+    "availability": "Research · projects · new ideas",
+    "photo": "",
+    "heroImage": ""
+  },
+  "projects": [
+    {
+      "id": "research-overview",
+      "title": "Research",
+      "category": "Explore my academic work",
+      "description": "Research, ideas, and work in progress at the ADAM Center, Khalifa University.",
+      "url": "research.html",
+      "cover": "orbit",
+      "image": ""
+    },
+    {
+      "id": "academic-profile",
+      "title": "Academic profile",
+      "category": "A little more context",
+      "description": "My academic profile, affiliation, and contact details on my existing Google Site.",
+      "url": "https://sites.google.com/view/s-kamal-krishnam-raju/home",
+      "cover": "grid",
+      "image": ""
+    }
+  ],
+  "updates": [],
+  "resources": [
+    {
+      "id": "original-site",
+      "title": "My Google Site",
+      "description": "My existing academic profile and contact details.",
+      "url": "https://sites.google.com/view/s-kamal-krishnam-raju/home"
+    }
+  ],
+  "navigation": [
+    {
+      "id": "nav-home",
+      "label": "Home",
+      "url": "index.html",
+      "newTab": false
+    },
+    {
+      "id": "nav-research",
+      "label": "Research",
+      "url": "research.html",
+      "newTab": false
+    },
+    {
+      "id": "nav-about",
+      "label": "About",
+      "url": "index.html#about",
+      "newTab": false
+    },
+    {
+      "id": "nav-original",
+      "label": "Google Site",
+      "url": "https://sites.google.com/view/s-kamal-krishnam-raju/home",
+      "newTab": true
+    },
+    {
+      "id": "nav-contact",
+      "label": "Contact",
+      "url": "index.html#contact",
+      "newTab": false
+    }
+  ],
+  "research": [
+    {
+      "id": "adam-center",
+      "title": "Advanced Digital & Additive Manufacturing",
+      "category": "Research environment",
+      "description": "Based at the Advanced Digital & Additive Manufacturing (ADAM) Center, Department of Mechanical and Nuclear Engineering, Khalifa University of Science and Technology, Abu Dhabi, UAE.",
+      "url": "https://sites.google.com/view/s-kamal-krishnam-raju/home",
+      "cover": "orbit",
+      "image": ""
+    }
+  ]
+}
